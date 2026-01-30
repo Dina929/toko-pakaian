@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Tokoh Pakaian</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Tokoh Pakaian</h1>
+  <p>Toko pakaian sederhana dan berkualitas</p>
+</header>
+
+<nav>
+  <a href="#">Home</a>
+</nav>
+
+<div class="container">
+
+  <!-- BAJU POPULER -->
+  <section>
+    <h2>Baju Populer</h2>
+
+    <div class="product">
+      <span>Kaos Polos (Rp50.000)</span>
+      <input type="number" min="1" value="1" id="qty-kaos">
+      <button onclick="tambahKeKeranjang('Kaos Polos', 50000, 'qty-kaos')">Tambah</button>
+    </div>
+
+    <div class="product">
+      <span>Jaket Hoodie (Rp150.000)</span>
+      <input type="number" min="1" value="1" id="qty-jaket">
+      <button onclick="tambahKeKeranjang('Jaket Hoodie', 150000, 'qty-jaket')">Tambah</button>
+    </div>
+  </section>
+
+  <!-- BAJU TERBARU -->
+  <section>
+    <h2>Baju Terbaru</h2>
+
+    <div class="product">
+      <span>Kemeja Flanel (Rp120.000)</span>
+      <input type="number" min="1" value="1" id="qty-flanel">
+      <button onclick="tambahKeKeranjang('Kemeja Flanel', 120000, 'qty-flanel')">Tambah</button>
+    </div>
+
+    <div class="product">
+      <span>Sweater Oversize (Rp130.000)</span>
+      <input type="number" min="1" value="1" id="qty-sweater">
+      <button onclick="tambahKeKeranjang('Sweater Oversize', 130000, 'qty-sweater')">Tambah</button>
+    </div>
+  </section>
+
+  <!-- KERANJANG -->
+  <section class="cart">
+    <h2>Keranjang Belanja</h2>
+    <ul id="keranjang"></ul>
+    <h3>Total: Rp <span id="total">0</span></h3>
+    <button onclick="pesan()">Pesan Sekarang</button>
+    <p id="pesan-status"></p>
+  </section>
+
+</div>
+
+<footer>
+  <p>&copy; 2026 Tokoh Pakaian</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
